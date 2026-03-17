@@ -194,4 +194,13 @@
 </table>
 
 </body>
-</html># morphological chart
+</html>
+
+
+![sanju](https://github.com/user-attachments/assets/aba26d99-d49f-454c-906a-62038040f1da)
+
+![gh](https://github.com/user-attachments/assets/06e257c3-fd17-4508-a030-4aaa5f9bab64)
+
+![gh1](https://github.com/user-attachments/assets/e3cbefe1-2807-4485-b98e-eca7f530cf53)
+![gh2](https://github.com/user-attachments/assets/9a9a493f-74c2-48bc-b1c4-ad6574614928)
+
