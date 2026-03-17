@@ -65,10 +65,10 @@
 
 </body>
 </html>
- # FUNTION TREE
+ ##  FUNTION TREE
 <img width="1536" height="1024" alt="af139d68-728b-47c9-b403-ed13906e927d" src="https://github.com/user-attachments/assets/a98bace5-7156-4754-9682-5d3d9c7e37b7" />
 
-#  FUNCTION CLUSTERING# 
+#  FUNCTION CLUSTERING
 <img width="642" height="423" alt="image" src="https://github.com/user-attachments/assets/6bc525f7-20cc-4730-94f4-a1a13087f8e4" />
 4.1 FUNCTION TREE
 <html>
@@ -104,7 +104,7 @@
 </head>
 <body>
 
-<h2>Activity - 3 : Morphological Chart</h2>
+# <h2>Activity - 3 : Morphological Chart</h2>
 
 <table>
     <thead>
