@@ -48,12 +48,3 @@ The system uses a controller to operate a motor mechanism that releases food fro
 
 ---
 
-### 7. Limitations
-- Needs power supply  
-- Requires maintenance  
-- Initial setup cost  
-
----
-
-### 8. Conclusion
-The Pet Feeding Bot is an efficient automation solution that improves pet care by ensuring consistent and controlled feeding.
