@@ -23,4 +23,7 @@ Final look of the bot
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/8b9dd32f-1f8e-41b6-a1f2-a37548161bc0" />
 
 # 7.4 BOM Sheet
+
+<img width="1386" height="642" alt="Screenshot 2026-06-12 110017" src="https://github.com/user-attachments/assets/959f9f3b-9250-4059-85e1-e3e0d79a4ff1" />
+
  
